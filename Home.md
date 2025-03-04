@@ -4,4 +4,4 @@ Welcome to the TopoBenchmark wiki! We provide below a brief description of the w
 
 This wiki provides an overview of topological liftings, and describes the current implementations in TopoBenchmark.
 
-* [TopoTune](TopoTune)
+# [TopoTune](TopoTune)
