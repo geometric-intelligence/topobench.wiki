@@ -5,11 +5,6 @@ This technique lifts a **Simplicial Complex** to a **Combinatorial Complex** by 
 
 This technique is proposed in [[1]](https://arxiv.org/abs/2206.00606).
 
-As additional contributions:
-1. Add code to make the SimplicialLoader work and actually return a ```Dataset``` and not a ```Data``` object.
-2. Add `get_combinatorial_complex_connectivity` to generate connectivity matrices
-3. Add an `HMCModel` class that operates over combinatorial complexes.
-
 ***
 [[1]](https://arxiv.org/abs/2206.00606)  Hajij, M., Zamzmi, G., Papamarkou, T., Miolane, N., Guzmán-Sáenz, A., Ramamurthy, K. N., ... & Schaub, M. T. (2022). Topological deep learning: Going beyond graph data. arXiv preprint arXiv:2206.00606.
 ***
