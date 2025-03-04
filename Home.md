@@ -1,5 +1,5 @@
 Welcome to the TopoBenchmark wiki! We provide below a brief description of the wiki sections. Please, take a look at the sidebar to navigate through the extra content.
 
-# [Liftings](Liftings)
+# [Structural Liftings](Liftings)
 
-This wiki provides an overview of topological liftings, and describes the current implementations in TopoBenchmark.
+This wiki describes the current topological lifting implementations in TopoBenchmark.
