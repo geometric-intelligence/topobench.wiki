@@ -1,4 +1,4 @@
-# [Structural Liftings](Liftings)
+# [Structural Liftings](Structural-Liftings)
 * **Graph to Simplicial Complex**
     * [DnD Lifting](DnD-Lifting-(Graph-to-Simplicial))
     * [Random Latent Clique Lifting](Random-Latent-Clique-Lifting-(Graph-to-Simplicial))
