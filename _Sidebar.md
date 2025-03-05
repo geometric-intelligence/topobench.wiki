@@ -1,7 +1,7 @@
 # [TopoTune](TopoTune)
-* Defining GCCNs
-* Defining backbone models
-* Reproducing experiments
+* **Defining GCCNs**
+* **Defining backbone models**
+* **Reproducing experiments**
 
 # [Structural Liftings](Structural-Liftings)
 * **Graph to Simplicial Complex**
