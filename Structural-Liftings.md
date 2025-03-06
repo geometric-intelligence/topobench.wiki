@@ -65,6 +65,12 @@ This wiki describes in detail the structural liftings currently compatible with 
 |  PointNet Lifting  | Feature-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/PointNet--Lifting-(Pointcloud-to-Hypergraph))  |
 |  Voronoi Lifting  | Feature-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Voronoi-Lifting-(Pointcloud-to-Hypergraph))  |
 
+# Simplicial to Combinatorial
+| Name | Type | Description |
+| --- | --- | --- |
+| Coface Lifting | Connectivity-based | [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Coface-Lifting-(Simplicial-to-Combinatorial)) |
+
+
 # Hypergraph to Simplicial
 | Name | Type | Description |
 | --- | --- | --- |
