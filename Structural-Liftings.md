@@ -14,6 +14,7 @@ This wiki describes in detail the structural liftings currently compatible with 
 |  Neighbourhood Complex Lifting   |   Connectivity-based  |   [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Neighbourhood-Complex-Lifting-(Graph-to-Simplicial))  |
 |  Graph Induced Lifting   |   Connectivity-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Graph-Induced-Lifting-(Graph-to-Simplicial))   |
 |  Eccentricity Lifting  |  Connectivity-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Eccentricity-Lifting-(Graph-to-Simplicial))  |
+| Feature‐Based Rips Complex  | Both connectivity and feature-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Feature%E2%80%90Based-Rips-Complex-(Graph-to-Simplicial)) |
 | Clique Lifting | Connectivity-based | [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Clique-Lifting-(Graph-to-Simplicial)) |
 | K-hop Lifting | Connectivity-based | [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/KHop-Lifting-(Graph-to-Simplicial)) |
 
@@ -31,6 +32,7 @@ This wiki describes in detail the structural liftings currently compatible with 
 |  Kernel Lifting  | Both connectivity and feature-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Kernel-Lifting-(Graph-to-Hypergraph))  |
 |  Mapper Lifting  | Connectivity-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Mapper-Lifting-(Graph-to-Hypergraph))  |
 |  Forman‐Ricci Curvature Coarse Geometry Lifting  |  Connectivity-based |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Forman%E2%80%90Ricci-Curvature-Coarse-Geometry-Lifting-(Graph-to-Hypergraph))  |
+| Protein Close Residues Lifting  |  Both connectivity and feature-based  | [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Protein-Close-Residues-Lifting-(Graph-to-Hypergraph))  |
 |  KNN Lifting  | Feature-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/)  |
 |  K-hop Lifting  |  Connectivity-based |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/KHop-Lifting-(Graph-to-Hypergraph))  |
 
@@ -40,14 +42,20 @@ This wiki describes in detail the structural liftings currently compatible with 
 | --- | --- | --- |
 |  Matroid lifting  | Connectivity-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Matroid-lifting-(Graph-to-Combinatorial))  |
 | Molecule Ring & Close Atoms Lifting   |  Both connectivity and feature-based |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Molecule-Ring-&-Close-Atoms-Lifting-(Graph-to-Combinatorial))  |
+| Molecule Ring & Functional Lifting | Both connectivity and feature-based | [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Molecule-Ring-&-Functional-Lifting-(Graph-to-Combinatorial)) |
 |  Simplicial Paths Lifting  |  Connectivity-based |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Simplicial-Paths-Lifting-(Graph-to-Combinatorial))  |
 
+# Pointcloud to Graph
+| Name | Type | Description |
+| --- | --- | --- |
+|Protein Lifting | Feature-based  |[Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Protein-Lifting-(Pointcloud-to-Graph))|
 
 # Pointcloud to Simplicial
 | Name | Type | Description |
 | --- | --- | --- |
 |  Delaunay Lifting  | Feature-based  |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Delaunay-Lifting-(Pointcloud-to-Simplicial))  |
 |  Random Flag Complex  |  Feature-based |  [Wiki page](https://github.com/geometric-intelligence/TopoBench/wiki/Random-Flag-Complex-(Pointcloud-to-Simplicial))  |
+
 
 # Pointcloud to Hypergraph
 | Name | Type | Description |
