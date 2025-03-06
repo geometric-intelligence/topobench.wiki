@@ -1,8 +1,7 @@
 TopoBench includes TopoTune, a comprehensive framework for easily defining and training new, general TDL models on any domain using any (graph) neural network ω as a backbone. The pre-print detailing this framework is [TopoTune: A Framework for Generalized Combinatorial Complex Neural Networks](https://arxiv.org/pdf/2410.06530). In a GCCN (pictured below), the input complex is represented as an ensemble of strictly augmented Hasse graphs, one per neighborhood of the complex. Each of these Hasse graphs is processed by a sub model ω, and the outputs are rank-wise aggregated in between layers. 
 
-<p align="center">
-  <img src="resources/gccn.jpg" width="700">
-</p>
+![gccn](https://github.com/user-attachments/assets/97747900-8e5e-401c-9ad9-764e16e1698e)
+**Generalized Combinatorial Complex Network (GCCN).** The input complex $\mathcal{C}$ has neighborhoods $\mathcal{N_C}$ = { $\mathcal{N_1}$ , $\mathcal{N_2}$, $\mathcal{N_3}$ }. **A.** The complex is expanded into three augmented Hasse graphs $\mathcal{G_\mathcal{N_i}}$ , $i=\{1,2,3\}$, each with features $H_\mathcal{N_i}$ represented as a colored disc. **B.** A GCCN layer dedicates one base architecture $\omega_\mathcal{N_i}$ **C.** The output of all the architectures $\omega_\mathcal{N_i}$ is aggregated rank-wise, then updated. In this example, only the complex's edge features (originally pink) are aggregated across multiple neighborhoods ($\mathcal{N_2}$ and $\mathcal{N_3}$). *
 
 # Defining and training a GCCN
 To implement and train a GCCN, run the following command line with the desired choice of dataset, lifting domain (ex: `cell`, `simplicial`), PyTorch Geometric backbone model (ex: `GCN`, `GIN`, `GAT`, `GraphSAGE`) and parameters (ex. `model.backbone.GNN.num_layers=2`), neighborhood structure (routes), and other hyperparameters.
