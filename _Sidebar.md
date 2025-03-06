@@ -26,6 +26,7 @@
     * [Mapper Lifting](Mapper-Lifting-(Graph-to-Hypergraph))
     * [Forman‐Ricci Curvature Coarse Geometry Lifting](Forman%E2%80%90Ricci-Curvature-Coarse-Geometry-Lifting-(Graph-to-Hypergraph))
     * [Protein Close Residues Lifting](https://github.com/geometric-intelligence/TopoBench/wiki/Protein-Close-Residues-Lifting-(Graph-to-Hypergraph))
+    * [Modularity Maximization Lifting](https://github.com/geometric-intelligence/TopoBench/wiki/Modularity-Maximization-Lifting-(Graph-to-Hypergraph))
     * [KNN Lifting](https://github.com/geometric-intelligence/TopoBench/wiki/KNN-Lifting-(Graph-to-Hypergraph))
     * [KHop Lifting](https://github.com/geometric-intelligence/TopoBench/wiki/KHop-Lifting-(Graph-to-Hypergraph))
 
