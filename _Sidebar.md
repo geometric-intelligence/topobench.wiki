@@ -9,6 +9,8 @@
     * [Random Latent Clique Lifting](Random-Latent-Clique-Lifting-(Graph-to-Simplicial))
     * [Line Lifting](Line-Lifting-(Graph-to-Simplicial))
     * [Neighbourhood Complex Lifting](Neighbourhood-Complex-Lifting-(Graph-to-Simplicial))
+    * [Clique Lifting (Graph to Simplicial)](https://github.com/geometric-intelligence/TopoBench/wiki/Clique-Lifting-(Graph-to-Simplicial))
+    * [KHop Lifting (Graph to Simplicial)](https://github.com/geometric-intelligence/TopoBench/wiki/KHop-Lifting-(Graph-to-Simplicial))
 * **Graph to Cell Complex**
     * [Discrete Configuration Complex](Discrete-Configuration-Complex-(Graph-to-Cell))
     * [Graph Induced Lifting](Graph-Induced-Lifting-(Graph-to-Simplicial))
