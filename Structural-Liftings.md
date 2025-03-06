@@ -3,7 +3,7 @@ In the context of TDL, liftings facilitate the mapping of data from one topologi
 * The structural lifting is responsible for the transformation of the underlying relationships or elements of the data. For instance, it might determine how nodes and edges in a graph are mapped into triangles and tetrahedra in a simplicial complex. This structural transformation can be further categorized into connectivity-based, where the mapping relies solely on the existing connections within the data, and feature-based, where the data's inherent properties or features guide the new structure. 
 * The feature lifting, conversely, addresses the transfer of data attributes or features during mapping, ensuring that the properties associated with the data elements are consistently preserved in the new representation.
 
-This wiki describes in detail the structural liftings implemented in TopoBench --taxonomized by source and destination topological domains. Most of them are submissions of the ICML TDL Challenge 2024 ([paper](https://proceedings.mlr.press/v251/bernardez24a.html) | [repo](https://github.com/pyt-team/challenge-icml-2024)):
+This wiki describes in detail the structural liftings currently compatible with `TopoBench` --taxonomized by source and destination topological domains. Most of them are winner submissions of the ICML TDL Challenge 2024 ([paper](https://proceedings.mlr.press/v251/bernardez24a.html) | [repo](https://github.com/pyt-team/challenge-icml-2024)), and a few of them are still in progress of being implemented in TB:
 
 # Graph to Simplicial Complex
 | Name | Type | Description |
